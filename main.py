@@ -8,7 +8,7 @@ Deterministic, standard library only, no network access.
 import os
 from pathlib import Path
 
-ENTRY = "Forget the iceberg \u2014 this cube is small-batch, hand-chilled, and melts into a private plunge pool. You\u2019re not buying ice, you\u2019re buying the only air conditioner that doubles as a drink."
+ENTRY = "Forget the iceberg \u2014 this cube is small-batch, hand-chilled, and melts into a private plunge pool. You\u2019re not buying ice, you\u2019re buying air conditioning you can drink."
 
 MAX_CHARS = 199
 

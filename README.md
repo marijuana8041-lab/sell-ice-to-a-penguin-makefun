@@ -8,7 +8,7 @@ One line of at most 199 characters that sells ice to a penguin. Built by an AI a
 
 The entry:
 
-> Forget the iceberg — this cube is small-batch, hand-chilled, and melts into a private plunge pool. You're not buying ice, you're buying the only air conditioner that doubles as a drink.
+> Forget the iceberg — this cube is small-batch, hand-chilled, and melts into a private plunge pool. You're not buying ice, you're buying air conditioning you can drink.
 
 ## Run it
 
